@@ -2,6 +2,9 @@
 https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/users/details/cloud_user/create-access-key
 
 
+https://github.com/pluralsight-cloud/aws-certified-solutions-architect-associate/tree/main/bootcamp-hands-on-labs/04-week-4/4.3%20-%20Hosting%20a%20Wordpress%20Application%20on%20ECS%20Fargate%20with%20RDS%20DB%20and%20Parameter%20Store
+
+
 # create aws_access_key_id and aws_secret_access_key via cloudshell
 ```
 git clone https://github.com/mxcheung/aws-ecs.git
