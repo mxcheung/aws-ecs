@@ -42,6 +42,15 @@ cd /home/cloudshell-user/aws-ecs/word_press_ecs/
 git clone https://github.com/mxcheung/aws-ecs.git
 cd /home/cloudshell-user/aws-ecs/word_press_ecs/
 . ./set_up.sh
+
+export AWS_ACCESS_KEY_ID=AKIAZESXXXXXXXXXXXXXXX
+export AWS_SECRET_ACCESS_KEY=4mWan3ZPXXXXXXXX
+git clone https://github.com/mxcheung/aws-ecs.git
+export MY_ENV_DIR="$HOME/environment"
+cd $MY_ENV_DIR/aws-ecs/word_press_ecs/
+. ./set_up.sh
+
+
 ```
 
 
