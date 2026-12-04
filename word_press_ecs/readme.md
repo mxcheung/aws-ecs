@@ -23,6 +23,10 @@ secret_access_key=$(jq -r '.AccessKey.SecretAccessKey' access-key-response.json)
 echo "AccessKeyId: $access_key_id"
 echo "SecretAccessKey: $secret_access_key"
 
+export MY_ENV_DIR="$HOME/environment"
+cd $MY_ENV_DIR/aws-ecs/word_press_ecs/
+. ./set_up.sh
+
 
 cd /home/cloudshell-user/aws-ecs/word_press_ecs/user_credentials/
 . ./set_up.sh
